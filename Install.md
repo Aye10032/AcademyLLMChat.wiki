@@ -31,7 +31,6 @@ pip install -r requirements.txt
 ```
 注意，本项目使用的pandas版本为pandas 2.0，langchain为langchain 0.1，因此请务必建立新的环境进行运行，否则可能会造成您现有的旧版本代码无法运行。
 
-# 二、数据初始化
-
-
+# 二、修改配置文件
+首先，请将根目录下的`config.example.yml`复制到`config.yml`作为您自己的配置文件
 
